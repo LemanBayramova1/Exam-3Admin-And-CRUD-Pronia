@@ -1,0 +1,598 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\Exam-3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513152307_CreateImage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Exam-3\\Migrations\\20260513152307_CreateImage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\viewmodels\\product\\updateproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\viewmodels\\product\\updateproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\viewmodels\\product\\createproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\viewmodels\\product\\createproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\utilities\\extensions\\fileuploadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\utilities\\extensions\\fileuploadextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\exam-3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\exam-3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513135435_Db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Exam-3\\Migrations\\20260513135435_Db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513134843_CreateDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Exam-3\\Migrations\\20260513134843_CreateDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\controllers\\tagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\controllers\\tagcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\viewmodels\\homevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\viewmodels\\review\\createreviewvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\viewmodels\\review\\createreviewvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\viewmodels\\review\\updatereviewvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\viewmodels\\review\\updatereviewvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\models\\base\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|c:\\users\\user\\source\\repos\\exam-3\\exam-3\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EEC59A57-D763-4842-8B2F-33142F4C2F6D}|Exam-3\\Exam-3.csproj|solutionrelative:exam-3\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20260513152307_CreateImage.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513152307_CreateImage.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Migrations\\20260513152307_CreateImage.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513152307_CreateImage.cs",
+              "RelativeToolTip": "Exam-3\\Migrations\\20260513152307_CreateImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T15:23:08.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAwEwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:08:23.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Product.cs",
+              "RelativeToolTip": "Exam-3\\Models\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAlwBAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:54:22.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T12:37:27.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAADwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T12:36:47.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\DAL\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Exam-3\\DAL\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\DAL\\AppDbContext.cs",
+              "RelativeToolTip": "Exam-3\\DAL\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwAoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:23:04.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Exam-3\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:22:01.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Category.cs",
+              "RelativeToolTip": "Exam-3\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:58:03.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T12:36:58.107Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateProductVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\ViewModels\\Product\\UpdateProductVm.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\ViewModels\\Product\\UpdateProductVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\ViewModels\\Product\\UpdateProductVm.cs",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\ViewModels\\Product\\UpdateProductVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:03:22.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateProductVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\ViewModels\\Product\\CreateProductVm.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\ViewModels\\Product\\CreateProductVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\ViewModels\\Product\\CreateProductVm.cs",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\ViewModels\\Product\\CreateProductVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:02:34.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Models\\Tag.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Tag.cs",
+              "RelativeToolTip": "Exam-3\\Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:58:23.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Review.cs",
+              "RelativeToolTip": "Exam-3\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:57:48.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Exam-3\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T10:23:49.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FileUploadExtension.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Utilities\\Extensions\\FileUploadExtension.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Utilities\\Extensions\\FileUploadExtension.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Utilities\\Extensions\\FileUploadExtension.cs",
+              "RelativeToolTip": "Exam-3\\Utilities\\Extensions\\FileUploadExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T14:08:56.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Exam-3",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Exam-3.csproj",
+              "RelativeDocumentMoniker": "Exam-3\\Exam-3.csproj",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Exam-3.csproj",
+              "RelativeToolTip": "Exam-3\\Exam-3.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-13T14:06:32.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20260513135435_Db.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513135435_Db.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Migrations\\20260513135435_Db.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513135435_Db.cs",
+              "RelativeToolTip": "Exam-3\\Migrations\\20260513135435_Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:54:35.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260513134843_CreateDb.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513134843_CreateDb.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Migrations\\20260513134843_CreateDb.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Migrations\\20260513134843_CreateDb.cs",
+              "RelativeToolTip": "Exam-3\\Migrations\\20260513134843_CreateDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:48:44.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ReviewController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Controllers\\ReviewController.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Controllers\\ReviewController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Controllers\\ReviewController.cs",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Controllers\\ReviewController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:09:05.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\appsettings.json",
+              "RelativeDocumentMoniker": "Exam-3\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\appsettings.json",
+              "RelativeToolTip": "Exam-3\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T10:39:23.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "TagController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Controllers\\TagController.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Controllers\\TagController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Controllers\\TagController.cs",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Controllers\\TagController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:29:34.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T11:25:04.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T11:22:59.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HomeVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\ViewModels\\HomeVm.cs",
+              "RelativeDocumentMoniker": "Exam-3\\ViewModels\\HomeVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\ViewModels\\HomeVm.cs",
+              "RelativeToolTip": "Exam-3\\ViewModels\\HomeVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:34:41.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Exam-3\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T10:28:14.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateReviewVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\ViewModels\\Review\\CreateReviewVm.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\ViewModels\\Review\\CreateReviewVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\ViewModels\\Review\\CreateReviewVm.cs",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\ViewModels\\Review\\CreateReviewVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:34:34.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T11:23:15.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T11:24:14.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "UpdateReviewVm.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\ViewModels\\Review\\UpdateReviewVm.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\ViewModels\\Review\\UpdateReviewVm.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\ViewModels\\Review\\UpdateReviewVm.cs",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\ViewModels\\Review\\UpdateReviewVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:34:52.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Exam-3\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T11:24:33.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Base\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Models\\Base\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Models\\Base\\BaseEntity.cs",
+              "RelativeToolTip": "Exam-3\\Models\\Base\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:38:33.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Program.cs",
+              "RelativeDocumentMoniker": "Exam-3\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Program.cs",
+              "RelativeToolTip": "Exam-3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T10:24:45.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Exam-3\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T10:28:41.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Exam-3\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\Exam-3\\Exam-3\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Exam-3\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-13T10:28:56.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
